@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+  padding: 20px;
+}
+
+.resume {
+  max-width: 1100px;
+  margin: auto;
+  background: #2a2a2a;
+  padding: 20px;
+}
+
+/* ======== HEADER ========== */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-bottom: 1px solid #3e3c3c;
+  padding-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.profile img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+
+.title {
+  color: #8fd1ff;
+  font-size: 16px;
+}
+
+.contact-info  {
+  font-size: 14px;
+  color: #fff;
+  list-style: none;
+
+}
+
+
+/* ========== CONTENT ==============  */
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.left section,
+.right section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  background: #3a3a3a;
+  padding: 8px 10px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.item {
+  margin-bottom: 15px;
+}
+
+.item h3 {
+  font-size: 14px;
+}
+
+.item span {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.item p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #ccc;
+}
+
+/* ======== SKILLS ======== */
+.skill {
+  margin-bottom: 12px;
+}
+
+.skill span {
+  font-size: 14px;
+}
+
+.bar, .bar2, .bar3, .bar4, .bar5, .bar6{
+  background: #444;
+  height: 8px;
+  margin-top: 5px;
+}
+
+
+
+.bar div {
+  height: 100%;
+  background: #255ca8;
+}
+
+.bar2 div {
+  height: 100%;
+  background: #4fc3f7;
+}
+
+.bar3 div {
+  height: 100%;
+  background: #79f74f;
+}
+.bar4 div {
+  height: 100%;
+  background: #f7f44f;
+}
+
+.bar5 div {
+  height: 100%;
+  background: #f76b4f;
+}
+
+.bar6 div {
+  height: 100%;
+  background: #f76b4f;
+}
+
+
+
+
+
+
+
+
+
+.list li {
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==================== RESPONSIVE FOR DESKTOP ===================== */
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .content {
+    flex-direction: row;
+  }
+
+  .left {
+    width: 65%;
+  }
+
+  .right {
+    width: 35%;
+  }
+}
